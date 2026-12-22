@@ -23,7 +23,7 @@ function Output({ userInput }) {
                     <tr key={year}>
                         <td>{row.year}</td>
                         <td>{formatter.format(row.valueEndOfYear)}</td>
-                        <td>{formatter.format(row.Interest)}</td>
+                        <td>{formatter.format(row.interest)}</td>
                         <td>{formatter.format(row.valueEndOfYear - (userInput.initialInvestment + row.annualInvestment * row.year))}</td>
                         <td>{formatter.format(userInput.initialInvestment + row.annualInvestment * row.year)}</td>
                     </tr>
