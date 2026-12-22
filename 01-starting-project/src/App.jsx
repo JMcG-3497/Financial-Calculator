@@ -5,26 +5,26 @@ import Output from './components/Output'
 
 function App() {
   const [userInput, setUserInput] = useState({
-    initialInvestment: 0,
-    annualInvestment: 0,
-    expectedReturn: 0,
-    duration: 0
+    initialInvestment: '',
+    annualInvestment: '',
+    expectedReturn: '',
+    duration: '',
   });
 
   function calculateInvestment(inputIdentifier, newValue) {
-    setUserInput(previousInput) => {
+    setUserInput(previousInput => {
       return {
         ...previousInput,
-        [inputIdentifier]: newValue
+        [inputIdentifier]: newValue,
       }
-    };
+    });
   }
   
   return (
     <>
     <Header/>
     <UserIn userInput={userInput} onChange={calculateInvestment}/>
-    <Output/>
+    <Output userInput={userInput}/>
     </>
   )
 }
